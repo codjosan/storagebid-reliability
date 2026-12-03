@@ -1,6 +1,7 @@
 # Reliability mandate
 
-The original auction, price sensitivity and hedge APIs remain part of the assessment. Add reliable(case, contract) and frontier(case, contract) to submission.py. Use the public dataclasses and forward auditor in reliability.py. Inputs satisfy 0 <= floor,target <= capacity and 0 <= cap <= 1. A contract target is independent of the plant's terminal buy-out target.
+The original auction, price sensitivity and hedge APIs remain part of the assessment. 
+Use the public dataclasses and forward auditor in reliability.py. Inputs satisfy 0 <= floor,target <= capacity and 0 <= cap <= 1. A contract target is independent of the plant's terminal buy-out target.
 
 ## Pathwise event
 

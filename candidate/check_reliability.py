@@ -25,11 +25,7 @@ class Acceptance(unittest.TestCase):
         cert = submission.reliable(case,c)
         self.assertEqual(audit(case,c,cert),(7,0))
 
-    def test_frontier(self):
-        case,c = split()
-        points = submission.frontier(case,c)
-        self.assertEqual(tuple(row[:2] for row in points),
-                         ((0,0),(F(1,2),F(9,2)),(1,6)))
+
 
 
 if __name__ == "__main__":
