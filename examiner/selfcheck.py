@@ -1,4 +1,3 @@
-"""Cross-check independent algorithms and run the candidate public fixtures on the oracle."""
 import sys
 import unittest
 from dataclasses import replace

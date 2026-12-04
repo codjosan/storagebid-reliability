@@ -1,4 +1,3 @@
-"""Audit a submitted primal policy and independently bound its objective from above."""
 import argparse
 import importlib
 import sys

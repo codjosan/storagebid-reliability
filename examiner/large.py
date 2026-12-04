@@ -1,4 +1,4 @@
-"""Independent polynomial single-window examiner for wide price ladders."""
+
 from fractions import Fraction
 from functools import lru_cache
 from market_model import Bid, Decision, State, settle, signals, start, terminal

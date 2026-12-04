@@ -1,4 +1,4 @@
-"""Support-line dynamic programming and an exact two-policy primal witness."""
+
 from fractions import Fraction
 from functools import lru_cache
 
